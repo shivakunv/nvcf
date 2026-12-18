@@ -3,7 +3,7 @@ module ratelimiter
 go 1.26.10
 
 require (
-	github.com/KimMachineGun/automemlimit v0.7.5
+	github.com/KimMachineGun/automemlimit v1.0.2
 	github.com/auth0/go-jwt-middleware/v2 v2.3.0
 	github.com/carlmjohnson/versioninfo v0.22.5
 	github.com/dsx-ai-factory/nvcf/src/libraries/go/lib v0.0.0-20260728185909-afca4ec2fb26
