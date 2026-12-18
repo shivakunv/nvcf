@@ -18,6 +18,7 @@ require (
 	github.com/goccy/go-json v0.10.5
 	github.com/google/uuid v1.6.0
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
+	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.4
 	github.com/hashicorp/go-metrics v0.5.4
 	github.com/hellofresh/health-go/v5 v5.5.5
 	github.com/jellydator/ttlcache/v3 v3.4.0
