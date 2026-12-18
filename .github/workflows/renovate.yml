@@ -64,3 +64,4 @@ jobs:
           # an admin/global setting and cannot be granted by the repo's own
           # renovate.json (that would let a PR grant itself exec permission).
           RENOVATE_ALLOWED_POST_UPGRADE_COMMANDS: '["^bazel mod tidy$"]'
+          LOG_LEVEL: debug
