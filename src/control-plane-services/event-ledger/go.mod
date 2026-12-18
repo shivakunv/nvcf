@@ -29,7 +29,7 @@ require (
 	github.com/gorilla/handlers v1.5.2
 	github.com/gorilla/mux v1.8.1
 	github.com/iancoleman/strcase v0.3.0
-	github.com/lestrrat-go/httprc v1.0.6
+	github.com/lestrrat-go/httprc/v3 v3.0.6
 	github.com/lestrrat-go/jwx/v2 v2.1.6
 	github.com/linkedin/goavro/v2 v2.13.1
 	github.com/mitchellh/mapstructure v1.5.0
@@ -122,6 +122,8 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+require github.com/lestrrat-go/httprc v1.0.6
 
 replace github.com/dsx-ai-factory/nvcf/src/control-plane-services/event-ledger/common => ./common
 
