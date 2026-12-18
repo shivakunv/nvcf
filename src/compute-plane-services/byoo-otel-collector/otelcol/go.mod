@@ -27,26 +27,26 @@ require (
 	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8seventsreceiver v0.160.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8sobjectsreceiver v0.160.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.160.0
-	go.opentelemetry.io/collector/component v1.66.0
-	go.opentelemetry.io/collector/confmap v1.66.0
-	go.opentelemetry.io/collector/confmap/provider/envprovider v1.66.0
-	go.opentelemetry.io/collector/confmap/provider/fileprovider v1.66.0
-	go.opentelemetry.io/collector/confmap/provider/httpprovider v1.66.0
-	go.opentelemetry.io/collector/confmap/provider/httpsprovider v1.66.0
-	go.opentelemetry.io/collector/confmap/provider/yamlprovider v1.66.0
-	go.opentelemetry.io/collector/connector v0.160.0
-	go.opentelemetry.io/collector/exporter v1.66.0
-	go.opentelemetry.io/collector/exporter/debugexporter v0.160.0
-	go.opentelemetry.io/collector/exporter/otlpexporter v0.160.0
-	go.opentelemetry.io/collector/exporter/otlphttpexporter v0.160.0
-	go.opentelemetry.io/collector/extension v1.66.0
-	go.opentelemetry.io/collector/otelcol v0.160.0
-	go.opentelemetry.io/collector/processor v1.66.0
-	go.opentelemetry.io/collector/processor/batchprocessor v0.160.0
-	go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.160.0
-	go.opentelemetry.io/collector/receiver v1.66.0
-	go.opentelemetry.io/collector/receiver/otlpreceiver v0.160.0
-	go.opentelemetry.io/collector/service v0.160.0
+	go.opentelemetry.io/collector/component v1.73.0
+	go.opentelemetry.io/collector/confmap v1.73.0
+	go.opentelemetry.io/collector/confmap/provider/envprovider v1.73.0
+	go.opentelemetry.io/collector/confmap/provider/fileprovider v1.73.0
+	go.opentelemetry.io/collector/confmap/provider/httpprovider v1.73.0
+	go.opentelemetry.io/collector/confmap/provider/httpsprovider v1.73.0
+	go.opentelemetry.io/collector/confmap/provider/yamlprovider v1.73.0
+	go.opentelemetry.io/collector/connector v0.167.0
+	go.opentelemetry.io/collector/exporter v1.73.0
+	go.opentelemetry.io/collector/exporter/debugexporter v0.167.0
+	go.opentelemetry.io/collector/exporter/otlpexporter v0.167.0
+	go.opentelemetry.io/collector/exporter/otlphttpexporter v0.167.0
+	go.opentelemetry.io/collector/extension v1.73.0
+	go.opentelemetry.io/collector/otelcol v0.167.0
+	go.opentelemetry.io/collector/processor v1.73.0
+	go.opentelemetry.io/collector/processor/batchprocessor v0.167.0
+	go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.167.0
+	go.opentelemetry.io/collector/receiver v1.73.0
+	go.opentelemetry.io/collector/receiver/otlpreceiver v0.166.0
+	go.opentelemetry.io/collector/service v0.167.0
 	golang.org/x/sys v0.49.0
 )
 
