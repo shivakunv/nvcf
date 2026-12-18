@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "prHourlyLimit": 10,
-  "prConcurrentLimit": 10,
+  "prConcurrentLimit": 20,
   "dependencyDashboard": false,
   "extends": [
     "config:recommended",
@@ -51,7 +51,7 @@
       "matchManagers": ["gomod"],
       "matchUpdateTypes": ["major"],
       "postUpgradeTasks": {
-        "commands": ["bazel mod tidy"],
+        "commands": ["/tmp/bazel-bin/bazel mod tidy"],
         "fileFilters": ["MODULE.bazel", "MODULE.bazel.lock"],
         "executionMode": "branch"
       }
