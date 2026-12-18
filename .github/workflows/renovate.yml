@@ -18,7 +18,7 @@ name: Renovate
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 9 * * *" # every day at 9:00 AM UTC
+    - cron: "0 9 * * 1" # every Monday at 9:00 AM UTC
 
 permissions:
   contents: read
@@ -37,6 +37,20 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
 
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: tools/go-toolchain/go.mod
+          cache: false
+
+      # bazelisk is needed so postUpgradeTasks can run `bazel mod tidy` on
+      # major gomod bumps; same install pattern as bazel.yml's bazel-docker job.
+      - name: Install bazelisk
+        run: |
+          sudo curl -fsSLo /usr/local/bin/bazel \
+            https://github.com/bazelbuild/bazelisk/releases/download/v1.20.0/bazelisk-linux-amd64
+          sudo chmod +x /usr/local/bin/bazel
+          bazel version
+
       - name: Run Renovate
         uses: renovatebot/github-action@9fea9f0fbf80401026d11d03911d62b1f70fef1f # v46.3.3
         with:
@@ -44,5 +58,9 @@ jobs:
           renovate-version: "44.108.2"
         env:
           RENOVATE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          RENOVATE_REPOSITORIES: '["dsx-ai-factory/nvcf"]'
+          RENOVATE_REPOSITORIES: '["shivakunv/nvcf"]'
           RENOVATE_ONBOARDING: false
+          # postUpgradeTasks commands must be allow-listed explicitly; this is
+          # an admin/global setting and cannot be granted by the repo's own
+          # renovate.json (that would let a PR grant itself exec permission).
+          RENOVATE_ALLOWED_POST_UPGRADE_COMMANDS: '["^bazel mod tidy$"]'

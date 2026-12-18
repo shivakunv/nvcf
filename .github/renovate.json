@@ -11,6 +11,7 @@
   "baseBranches": ["main"],
   "enabledManagers": ["gomod"],
   "recreateWhen": "always",
+  "forkProcessing": "enabled",
   "ignorePaths": [
     "**/vendor/**",
     "src/compute-plane-services/ess-agent/**",
@@ -44,6 +45,16 @@
         "go.opentelemetry.io/collector",
         "go.opentelemetry.io/collector/**"
       ]
+    },
+    {
+      "description": "A Go major bump that changes the module's import path (vN suffix) can leave MODULE.bazel's gazelle-generated use_repo() entries pointing at the old repository name for any module Bazel actually builds. bazel mod tidy regenerates them; it is a no-op commit when the bumped module is not Bazel-tracked.",
+      "matchManagers": ["gomod"],
+      "matchUpdateTypes": ["major"],
+      "postUpgradeTasks": {
+        "commands": ["bazel mod tidy"],
+        "fileFilters": ["MODULE.bazel", "MODULE.bazel.lock"],
+        "executionMode": "branch"
+      }
     }
   ]
 }
