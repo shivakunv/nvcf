@@ -5,28 +5,28 @@ module github.com/dsx-ai-factory/nvcf/src/compute-plane-services/byoo-otel-colle
 go 1.26.0
 
 require (
-	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/azuremonitorexporter v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/datadogexporter v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusexporter v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusremotewriteexporter v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/splunkhecexporter v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/basicauthextension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/bearertokenauthextension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/cgroupruntimeextension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckextension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckv2extension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/extension/oauth2clientauthextension v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/attributesprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/filterprocessor v0.160.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/azuremonitorexporter v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/datadogexporter v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusexporter v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusremotewriteexporter v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/splunkhecexporter v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/basicauthextension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/bearertokenauthextension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/cgroupruntimeextension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckextension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckv2extension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/oauth2clientauthextension v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/attributesprocessor v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/filterprocessor v0.167.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/processor/k8sattributesprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/metricstransformprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourcedetectionprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8seventsreceiver v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8sobjectsreceiver v0.160.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.160.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/metricstransformprocessor v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourcedetectionprocessor v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor v0.166.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8seventsreceiver v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/k8sobjectsreceiver v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver v0.167.0
 	go.opentelemetry.io/collector/component v1.66.0
 	go.opentelemetry.io/collector/confmap v1.66.0
 	go.opentelemetry.io/collector/confmap/provider/envprovider v1.66.0
@@ -47,7 +47,7 @@ require (
 	go.opentelemetry.io/collector/receiver v1.66.0
 	go.opentelemetry.io/collector/receiver/otlpreceiver v0.160.0
 	go.opentelemetry.io/collector/service v0.160.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
@@ -576,12 +576,12 @@ replace github.com/DataDog/datadog-agent/comp/core/delegatedauth => github.com/D
 
 replace github.com/DataDog/datadog-agent/comp/core/delegatedauth/api/cloudauth/aws => github.com/DataDog/datadog-agent/comp/core/delegatedauth/api/cloudauth/aws v0.79.0-devel.0.20260402163801-bfa4eff6c991
 
-replace golang.org/x/crypto => golang.org/x/crypto v0.58.0
+replace golang.org/x/crypto => golang.org/x/crypto v0.62.0
 
-replace golang.org/x/net => golang.org/x/net v0.61.0
+replace golang.org/x/net => golang.org/x/net v0.65.0
 
-replace golang.org/x/text => golang.org/x/text v0.44.0
+replace golang.org/x/text => golang.org/x/text v0.45.0
 
-replace google.golang.org/grpc => google.golang.org/grpc v1.85.0
+replace google.golang.org/grpc => google.golang.org/grpc v1.86.0
 
-replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.5
+replace github.com/klauspost/compress => github.com/klauspost/compress v1.21.0
